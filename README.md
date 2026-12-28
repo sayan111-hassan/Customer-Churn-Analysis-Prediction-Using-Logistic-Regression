@@ -1,10 +1,10 @@
 # Customer Churn Analysis & Prediction Using Logistic Regression
 
 ### 👥 Team: Neural Nexus
-1. **Ranit Ghosh**
-2. **Rittik Das**
-3. **Soumyadeep Das**
-4. **Vivek Majumder**
+1. **Ghosh**
+2. **Das**
+3. **deep Das**
+4. ** Majumder**
 
 ---
 
